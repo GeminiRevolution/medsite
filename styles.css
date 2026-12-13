@@ -1,0 +1,457 @@
+/* =========================================================
+   Алтай-Мед — Многопрофильная клиника (Лабораторная работа №3)
+   ========================================================= */
+
+:root {
+    --brand-blue: #0d529e;
+    --brand-blue-dark: #093d78;
+    --brand-green: #10b981;
+    --brand-green-dark: #059669;
+    --text-dark: #1f2937;
+    --text-muted: #64748b;
+    --bg-light: #f8fafc;
+    --border-light: #e2e8f0;
+    --card-radius: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text-dark);
+    background-color: #ffffff;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Шапка и навигация */
+#site-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.navbar {
+    padding: 0.9rem 0;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none !important;
+}
+
+.brand-logo-icon {
+    width: 44px;
+    height: 44px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.brand-title {
+    display: block;
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--brand-blue);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.brand-subtitle {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: var(--brand-green);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 2px;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-dark) !important;
+    font-weight: 600;
+    font-size: 0.96rem;
+    padding: 0.5rem 0.95rem !important;
+    border-radius: 8px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-item.active .nav-link {
+    color: var(--brand-blue) !important;
+    background-color: rgba(13, 82, 158, 0.06);
+}
+
+/* Главный баннер (Hero Section — соответствие макету Figma) */
+.hero-section {
+    position: relative;
+    background-color: #164479;
+    background-image: linear-gradient(
+        135deg,
+        rgba(13, 62, 118, 0.84) 0%,
+        rgba(16, 63, 112, 0.88) 100%
+    ), url("img/hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 4.5rem 0 5rem;
+    min-height: 610px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(6px);
+    color: #f1f5f9;
+    font-size: 0.86rem;
+    font-weight: 500;
+    padding: 7px 16px;
+    border-radius: 999px;
+    margin-bottom: 1.5rem;
+}
+
+.hero-badge svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.hero-title {
+    font-size: 3.15rem;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    margin-bottom: 1.25rem;
+}
+
+.hero-subtitle {
+    font-size: 1.08rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 560px;
+    margin-bottom: 2rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Кнопки */
+.btn-emerald {
+    background-color: var(--brand-green);
+    border-color: var(--brand-green);
+    color: #ffffff !important;
+    font-weight: 700;
+    padding: 0.85rem 1.75rem;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-emerald:hover {
+    background-color: var(--brand-green-dark);
+    border-color: var(--brand-green-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(16, 185, 129, 0.32);
+}
+
+.btn-hero-outline {
+    background-color: rgba(10, 38, 74, 0.35);
+    border: 1.5px solid rgba(255, 255, 255, 0.78);
+    color: #ffffff !important;
+    font-weight: 700;
+    padding: 0.85rem 1.75rem;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-hero-outline:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+    border-color: #ffffff;
+}
+
+.btn-brand-blue {
+    background-color: var(--brand-blue);
+    border-color: var(--brand-blue);
+    color: #ffffff !important;
+    font-weight: 700;
+    padding: 0.82rem 1.5rem;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-brand-blue:hover {
+    background-color: var(--brand-blue-dark);
+    border-color: var(--brand-blue-dark);
+    transform: translateY(-1px);
+}
+
+/* Карточка быстрой записи на приём */
+.appointment-card {
+    background-color: #ffffff;
+    color: var(--text-dark);
+    border-radius: var(--card-radius);
+    padding: 2rem;
+    box-shadow: 0 22px 45px rgba(8, 30, 60, 0.32);
+}
+
+.appointment-card h2,
+.appointment-card h3 {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 1.35rem;
+}
+
+.appointment-card .form-control,
+.custom-form .form-control {
+    background-color: var(--bg-light);
+    border: 1px solid var(--border-light);
+    border-radius: 9px;
+    height: 48px;
+    padding: 0.65rem 1rem;
+    font-size: 0.96rem;
+    color: var(--text-dark);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-form textarea.form-control {
+    height: auto;
+}
+
+.appointment-card .form-control:focus,
+.custom-form .form-control:focus {
+    background-color: #ffffff;
+    border-color: var(--brand-blue);
+    box-shadow: 0 0 0 3px rgba(13, 82, 158, 0.14);
+}
+
+.form-disclaimer {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    text-align: center;
+    margin-top: 0.9rem;
+    margin-bottom: 0;
+}
+
+/* Баннер внутренних страниц */
+.page-banner {
+    background: linear-gradient(135deg, #0d529e 0%, #143d6b 100%);
+    color: #ffffff;
+    padding: 3rem 0;
+}
+
+.page-banner h1 {
+    font-weight: 800;
+    font-size: 2.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.page-banner p {
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 0;
+    max-width: 680px;
+}
+
+/* Секции и карточки */
+.section-padded {
+    padding: 4.25rem 0;
+}
+
+.section-alt {
+    background-color: var(--bg-light);
+}
+
+.section-heading {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 0.75rem;
+}
+
+.section-lead {
+    color: var(--text-muted);
+    margin-bottom: 2.25rem;
+    max-width: 660px;
+}
+
+.clinic-card {
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    background-color: #ffffff;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clinic-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
+}
+
+.clinic-card .card-body {
+    padding: 1.5rem;
+}
+
+.icon-badge {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: rgba(13, 82, 158, 0.1);
+    color: var(--brand-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+}
+
+.icon-badge.green {
+    background-color: rgba(16, 185, 129, 0.14);
+    color: var(--brand-green-dark);
+}
+
+.stat-box {
+    background-color: #ffffff;
+    border: 1px solid var(--border-light);
+    border-radius: 14px;
+    padding: 1.75rem 1.25rem;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 2.25rem;
+    font-weight: 900;
+    color: var(--brand-blue);
+    line-height: 1.1;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+}
+
+/* Таблицы (услуги, цены, расписание) */
+.clinic-table {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.clinic-table thead th {
+    background-color: var(--brand-blue);
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+    padding: 0.95rem 1.1rem;
+}
+
+.clinic-table tbody td {
+    padding: 0.9rem 1.1rem;
+    vertical-align: middle;
+}
+
+.price-tag {
+    font-weight: 700;
+    color: var(--brand-blue);
+    white-space: nowrap;
+}
+
+/* Отзывы */
+.review-card {
+    background-color: #ffffff;
+    border: 1px solid var(--border-light);
+    border-left: 4px solid var(--brand-green);
+    border-radius: 12px;
+    padding: 1.5rem;
+    height: 100%;
+}
+
+.review-stars {
+    color: #f59e0b;
+    font-size: 1.05rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.review-meta {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* Подвал */
+#site-footer {
+    background-color: #0f2540;
+    color: rgba(255, 255, 255, 0.82);
+    padding: 3.5rem 0 2rem;
+}
+
+#site-footer h5 {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+}
+
+#site-footer a {
+    color: rgba(255, 255, 255, 0.78);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+#site-footer a:hover {
+    color: var(--brand-green);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    font-size: 0.86rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Адаптивность */
+@media (max-width: 991.98px) {
+    .hero-section {
+        padding: 3rem 0 3.5rem;
+        min-height: auto;
+    }
+
+    .hero-title {
+        font-size: 2.3rem;
+    }
+
+    .appointment-card {
+        margin-top: 2.25rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-title {
+        font-size: 1.9rem;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

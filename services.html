@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Стоимость приёма врачей, МРТ, УЗИ и анализов в клинике Алтай-Мед в Барнауле." />
+    <title>Услуги и цены — Алтай-Мед</title>
+
+    <!-- Favicon (Лабораторная работа №4) -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+
+    <!-- Шрифт Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 4 CSS (Лабораторная работа №2) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" />
+
+    <!-- Пользовательская таблица стилей (Лабораторная работа №3) -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- SweetAlert2 (Лабораторная работа №5) -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Яндекс.Метрика (Лабораторная работа №5): замените 00000000 на ID вашего счётчика -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+        ym(00000000, "init", {
+            clickmap: true,
+            trackLinks: true,
+            accurateTrackBounce: true
+        });
+    </script>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header id="site-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="brand-logo" href="index.html">
+                    <img src="img/favicon.svg" alt="Логотип Алтай-Мед" class="brand-logo-icon" width="44" height="44" />
+                    <span>
+                        <span class="brand-title">Алтай-Мед</span>
+                        <span class="brand-subtitle">Многопрофильная клиника</span>
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active"><a class="nav-link" href="services.html">Услуги</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">О клинике</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipment.html">Оборудование</a></li>
+                    <li class="nav-item"><a class="nav-link" href="doctors.html">Врачи</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reviews.html">Отзывы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>Услуги и цены</h1>
+                <p>Прозрачный прайс-лист без скрытых доплат. Все цены актуальны на 2026 год.</p>
+            </div>
+        </section>
+
+        <section class="section-padded">
+            <div class="container">
+                <h2 class="section-heading" id="therapy">Консультации специалистов</h2>
+                <div class="table-responsive mb-5">
+                    <table class="table table-hover clinic-table mb-0">
+                        <thead>
+                            <tr>
+                                <th>Наименование услуги</th>
+                                <th>Длительность</th>
+                                <th>Стоимость</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Первичный приём врача-терапевта</td>
+                                <td>30 минут</td>
+                                <td class="price-tag">1 600 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Повторный приём врача-терапевта</td>
+                                <td>20 минут</td>
+                                <td class="price-tag">1 300 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Консультация кардиолога с расшифровкой ЭКГ</td>
+                                <td>40 минут</td>
+                                <td class="price-tag">2 200 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Первичный приём врача-невролога</td>
+                                <td>30 минут</td>
+                                <td class="price-tag">1 900 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Приём педиатра (дети от 0 до 18 лет)</td>
+                                <td>30 минут</td>
+                                <td class="price-tag">1 700 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Выезд врача-терапевта на дом в пределах Барнаула</td>
+                                <td>45 минут</td>
+                                <td class="price-tag">3 200 ₽</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h2 class="section-heading" id="diagnostics">Инструментальная и лабораторная диагностика</h2>
+                <div class="table-responsive mb-5">
+                    <table class="table table-hover clinic-table mb-0">
+                        <thead>
+                            <tr>
+                                <th>Вид исследования</th>
+                                <th>Готовность результата</th>
+                                <th>Стоимость</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>МРТ головного мозга (1.5 Тесла)</td>
+                                <td>В течение 2 часов</td>
+                                <td class="price-tag">4 500 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>МРТ одного отдела позвоночника</td>
+                                <td>В течение 2 часов</td>
+                                <td class="price-tag">4 200 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>УЗИ органов брюшной полости (экспертный класс)</td>
+                                <td>Сразу после приёма</td>
+                                <td class="price-tag">1 850 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Эхокардиография (УЗИ сердца)</td>
+                                <td>Сразу после приёма</td>
+                                <td class="price-tag">2 100 ₽</td>
+                            </tr>
+                            <tr>
+                                <td>Общий и биохимический анализ крови (расширенный)</td>
+                                <td>1 рабочий день</td>
+                                <td class="price-tag">1 450 ₽</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="appointment-card border">
+                            <h3>Записаться на выбранную услугу</h3>
+                            <form name="serviceBookingForm" id="serviceBookingForm" class="custom-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <input type="text" class="form-control" name="patientName" placeholder="Ваше имя" required />
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <input type="tel" class="form-control" name="patientPhone" placeholder="Номер телефона" required />
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <select class="form-control" name="department" required>
+                                        <option value="">Выберите услугу или отделение</option>
+                                        <option value="Терапия">Консультация терапевта</option>
+                                        <option value="Кардиология">Кардиология и ЭКГ</option>
+                                        <option value="Неврология">Приём невролога</option>
+                                        <option value="Педиатрия">Педиатрия</option>
+                                        <option value="МРТ / КТ">МРТ / КТ диагностика</option>
+                                        <option value="УЗИ / Анализы">УЗИ и анализы</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn btn-brand-blue btn-block">Оставить заявку на запись</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно: Вызов врача на дом (Bootstrap 4 Modal + site.js) -->
+    <div class="modal fade" id="homeDoctorModal" tabindex="-1" role="dialog" aria-labelledby="homeDoctorModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content" style="border-radius: 16px;">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title font-weight-bold" id="homeDoctorModalLabel">Вызов врача на дом / Запись</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Закрыть">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body pt-3">
+                    <form name="homeDoctorForm" id="homeDoctorForm" class="custom-form" novalidate>
+                        <div class="form-group">
+                            <label for="modalName" class="small font-weight-bold">Ваше имя</label>
+                            <input type="text" class="form-control" id="modalName" name="patientName" placeholder="Иван Иванов" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="modalPhone" class="small font-weight-bold">Номер телефона</label>
+                            <input type="tel" class="form-control" id="modalPhone" name="patientPhone" placeholder="+7 (999) 123-45-67" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="modalDepartment" class="small font-weight-bold">Направление</label>
+                            <select class="form-control" id="modalDepartment" name="department" required>
+                                <option value="">Выберите направление</option>
+                                <option value="Терапия">Терапия</option>
+                                <option value="Педиатрия">Педиатрия</option>
+                                <option value="Кардиология">Кардиология</option>
+                                <option value="Неврология">Неврология</option>
+                                <option value="Диагностика">Диагностика (МРТ / УЗИ)</option>
+                                <option value="Стоматология">Стоматология</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="modalAddress" class="small font-weight-bold">Адрес в Барнауле</label>
+                            <input type="text" class="form-control" id="modalAddress" name="patientAddress" placeholder="пр. Ленина, д. 45, кв. 12" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="modalSymptoms" class="small font-weight-bold">Комментарий (необязательно)</label>
+                            <textarea class="form-control" id="modalSymptoms" name="patientComment" rows="2" placeholder="Симптомы или удобное время визита"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-emerald btn-block">Подтвердить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал сайта -->
+    <footer id="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5>Клиника «Алтай-Мед»</h5>
+                    <p class="small mb-2">
+                        Многопрофильный медицинский центр в Барнауле. Высокие стандарты диагностики и лечения для всей семьи.
+                    </p>
+                    <p class="small mb-0">Лицензия МЗ Алтайского края № Л041-01151-22/00348192</p>
+                </div>
+                <div class="col-md-4 col-lg-4 mb-4 mb-md-0">
+                    <h5>Разделы сайта</h5>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-1"><a href="index.html">Главная</a></li>
+                        <li class="mb-1"><a href="services.html">Услуги и цены</a></li>
+                        <li class="mb-1"><a href="about.html">О клинике</a></li>
+                        <li class="mb-1"><a href="equipment.html">Оборудование</a></li>
+                        <li class="mb-1"><a href="doctors.html">Наши врачи</a></li>
+                        <li class="mb-1"><a href="reviews.html">Отзывы пациентов</a></li>
+                        <li><a href="contacts.html">Контакты и схема проезда</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-4">
+                    <h5>Контакты</h5>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-1">г. Барнаул, пр. Ленина, д. 63</li>
+                        <li class="mb-1">Телефон: <a href="tel:+73852554010">+7 (3852) 55-40-10</a></li>
+                        <li class="mb-1">Email: <a href="mailto:info@altay-med.ru">info@altay-med.ru</a></li>
+                        <li>Режим работы: Пн–Сб 07:30–20:00, Вс 08:30–18:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between">
+                <span>&copy; 2026 ООО «Алтай-Мед». Все права защищены.</span>
+                <span>Имеются противопоказания. Необходима консультация специалиста.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты Bootstrap 4 (3 тега script, Лабораторная работа №5) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js"></script>
+
+    <!-- Собственный скрипт обработки форм (только атрибут src, Лабораторная работа №5) -->
+    <script src="js/site.js"></script>
+</body>
+</html>
